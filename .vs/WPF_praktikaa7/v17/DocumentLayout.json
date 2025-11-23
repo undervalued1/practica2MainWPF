@@ -1,0 +1,494 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\pages\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:pages\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\styles\\ui\\textboxpassword.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:styles\\ui\\textboxpassword.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\validationrules\\emailvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:validationrules\\emailvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\pages\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:pages\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\styles\\ui\\textbox.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:styles\\ui\\textbox.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\styles\\ui\\validationstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:styles\\ui\\validationstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktika3\\bin\\Debug\\net8.0-windows\\users\\D_69117.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\styles\\ui\\label.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:styles\\ui\\label.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\styles\\ui\\mainmenu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:styles\\ui\\mainmenu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\styles\\ui\\grid.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:styles\\ui\\grid.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\styles\\ui\\deletebutton.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:styles\\ui\\deletebutton.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\styles\\ui\\borderitem.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:styles\\ui\\borderitem.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\styles\\ui\\addbutton.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:styles\\ui\\addbutton.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\styles\\themes\\darktheme\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:styles\\themes\\darktheme\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\petr1\\AppData\\Local\\Temp\\.vsdbgsrc\\4f58bab584ae79bb5f5673a6d2791bbf13b27b66738974a372c2174ab7e3961a\\DynamicPropertyReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\styles\\themes\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:styles\\themes\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\styles\\themes\\lighttheme\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:styles\\themes\\lighttheme\\lighttheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\validationrules\\passwordvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:validationrules\\passwordvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\validationrules\\isnulloremptyrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:validationrules\\isnulloremptyrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\validationrules\\isdatevalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:validationrules\\isdatevalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\validationrules\\loginvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:validationrules\\loginvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\wpf_praktikaa7\\wpf_praktikaa7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:wpf_praktikaa7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditPage.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Pages\\EditPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\EditPage.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Pages\\EditPage.xaml",
+              "RelativeToolTip": "Pages\\EditPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T16:01:50.894Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\MainPage.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-17T15:57:05.255Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Classes\\User.cs",
+              "RelativeDocumentMoniker": "Classes\\User.cs",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Classes\\User.cs",
+              "RelativeToolTip": "Classes\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:03:47.567Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "WPF_praktikaa7.csproj",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\WPF_praktikaa7.csproj",
+              "RelativeDocumentMoniker": "WPF_praktikaa7.csproj",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\WPF_praktikaa7.csproj",
+              "RelativeToolTip": "WPF_praktikaa7.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-23T10:28:33.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "D_69117.json",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktika3\\bin\\Debug\\net8.0-windows\\users\\D_69117.json",
+              "RelativeDocumentMoniker": "..\\WPF_praktika3\\bin\\Debug\\net8.0-windows\\users\\D_69117.json",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktika3\\bin\\Debug\\net8.0-windows\\users\\D_69117.json",
+              "RelativeToolTip": "..\\WPF_praktika3\\bin\\Debug\\net8.0-windows\\users\\D_69117.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T11:07:23.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:55:29.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ThemeHelper.cs",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\Themes\\ThemeHelper.cs",
+              "RelativeDocumentMoniker": "Styles\\Themes\\ThemeHelper.cs",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\Themes\\ThemeHelper.cs",
+              "RelativeToolTip": "Styles\\Themes\\ThemeHelper.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:49:18.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LightTheme.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\Themes\\LightTheme\\LightTheme.xaml",
+              "RelativeDocumentMoniker": "Styles\\Themes\\LightTheme\\LightTheme.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\Themes\\LightTheme\\LightTheme.xaml",
+              "RelativeToolTip": "Styles\\Themes\\LightTheme\\LightTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:46:32.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DarkTheme.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\Themes\\DarkTheme\\DarkTheme.xaml",
+              "RelativeDocumentMoniker": "Styles\\Themes\\DarkTheme\\DarkTheme.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\Themes\\DarkTheme\\DarkTheme.xaml",
+              "RelativeToolTip": "Styles\\Themes\\DarkTheme\\DarkTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:46:26.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditPage.xaml.cs",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Pages\\EditPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\EditPage.xaml.cs",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Pages\\EditPage.xaml.cs",
+              "RelativeToolTip": "Pages\\EditPage.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAgwB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:43:01.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\MainPage.xaml.cs",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAwwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:42:54.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DynamicPropertyReader.cs",
+              "DocumentMoniker": "C:\\Users\\petr1\\AppData\\Local\\Temp\\.vsdbgsrc\\4f58bab584ae79bb5f5673a6d2791bbf13b27b66738974a372c2174ab7e3961a\\DynamicPropertyReader.cs",
+              "ToolTip": "C:\\Users\\petr1\\AppData\\Local\\Temp\\.vsdbgsrc\\4f58bab584ae79bb5f5673a6d2791bbf13b27b66738974a372c2174ab7e3961a\\DynamicPropertyReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:41:06.334Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ValidationStyles.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\ValidationStyles.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\ValidationStyles.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\ValidationStyles.xaml",
+              "RelativeToolTip": "Styles\\UI\\ValidationStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:37:46.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TextBoxPassword.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\TextBoxPassword.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\TextBoxPassword.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\TextBoxPassword.xaml",
+              "RelativeToolTip": "Styles\\UI\\TextBoxPassword.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:37:40.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TextBox.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\TextBox.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\TextBox.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\TextBox.xaml",
+              "RelativeToolTip": "Styles\\UI\\TextBox.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:37:35.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainMenu.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\MainMenu.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\MainMenu.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\MainMenu.xaml",
+              "RelativeToolTip": "Styles\\UI\\MainMenu.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:37:30.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Label.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\Label.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\Label.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\Label.xaml",
+              "RelativeToolTip": "Styles\\UI\\Label.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:37:26.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Grid.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\Grid.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\Grid.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\Grid.xaml",
+              "RelativeToolTip": "Styles\\UI\\Grid.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:37:21.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DeleteButton.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\DeleteButton.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\DeleteButton.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\DeleteButton.xaml",
+              "RelativeToolTip": "Styles\\UI\\DeleteButton.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:37:17.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Button.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\Button.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\Button.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\Button.xaml",
+              "RelativeToolTip": "Styles\\UI\\Button.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:37:09.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BorderItem.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\BorderItem.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\BorderItem.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\BorderItem.xaml",
+              "RelativeToolTip": "Styles\\UI\\BorderItem.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:37:03.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AddButton.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\AddButton.xaml",
+              "RelativeDocumentMoniker": "Styles\\UI\\AddButton.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\Styles\\UI\\AddButton.xaml",
+              "RelativeToolTip": "Styles\\UI\\AddButton.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:36:58.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwB0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:34:05.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:32:40.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-23T10:29:15.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmailValidationRule.cs",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\ValidationRules\\EmailValidationRule.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\EmailValidationRule.cs",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\ValidationRules\\EmailValidationRule.cs",
+              "RelativeToolTip": "ValidationRules\\EmailValidationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:22:12.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PasswordValidationRule.cs",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\ValidationRules\\PasswordValidationRule.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\PasswordValidationRule.cs",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\ValidationRules\\PasswordValidationRule.cs",
+              "RelativeToolTip": "ValidationRules\\PasswordValidationRule.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:22:31.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoginValidationRule.cs",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\ValidationRules\\LoginValidationRule.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\LoginValidationRule.cs",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\ValidationRules\\LoginValidationRule.cs",
+              "RelativeToolTip": "ValidationRules\\LoginValidationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:22:27.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IsDateValidationRule.cs",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\ValidationRules\\IsDateValidationRule.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\IsDateValidationRule.cs",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\ValidationRules\\IsDateValidationRule.cs",
+              "RelativeToolTip": "ValidationRules\\IsDateValidationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:22:17.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IsNullOrEmptyRule.cs",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\ValidationRules\\IsNullOrEmptyRule.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\IsNullOrEmptyRule.cs",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\WPF_praktikaa7\\ValidationRules\\IsNullOrEmptyRule.cs",
+              "RelativeToolTip": "ValidationRules\\IsNullOrEmptyRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:22:17.226Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

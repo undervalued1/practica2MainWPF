@@ -1,0 +1,49 @@
+﻿<Page x:Class="WPF_praktikaa7.Pages.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WPF_praktikaa7.Pages"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      DataContext="{Binding RelativeSource={RelativeSource Self}}"
+      Title="MainPage">
+
+    <Grid Background="{DynamicResource BackgroundForm}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Панель кнопок с разными стилями -->
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Button Click="GoForm" Style="{StaticResource AddButton}"/>
+            <Button Click="Edit" Content="Редактировать"/>
+            <Button Click="Remove" Style="{StaticResource DeleteButton}"/>
+        </StackPanel>
+
+        <!-- Список пользователей в Border -->
+        <Border Grid.Row="1" Margin="20" BorderBrush="{DynamicResource BorderColor}" 
+                Background="{DynamicResource CardBackground}" BorderThickness="4" CornerRadius="6">
+            <ListView ItemsSource="{Binding service.Users}"
+                   MouseDoubleClick="Edit"
+                   SelectedItem="{Binding user}">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <Border Margin="5" Padding="10" CornerRadius="4" 
+                                BorderBrush="{DynamicResource BorderColor}" BorderThickness="1">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="{Binding Id}" Width="50" FontWeight="Bold"/>
+                                <TextBlock Text="{Binding Login}" Width="120" Margin="10,0"/>
+                                <TextBlock Text="{Binding Name}" Width="120" Margin="10,0"/>
+                                <TextBlock Text="{Binding Email}" Width="200" Margin="10,0"/>
+                                <TextBlock Text="{Binding CreatedAt, StringFormat={}{0:dd.MM.yyyy}}" Width="100" Margin="10,0"/>
+                            </StackPanel>
+                        </Border>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </Border>
+    </Grid>
+</Page>
