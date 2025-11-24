@@ -13,7 +13,8 @@ namespace WPF_praktikaa7.Data
         public DbSet<User> Users { get; set; }
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer(@"Server=AZART;Database=Praktika7;Trusted_Connection=True;TrustServerCertificate=True;");
+            optionsBuilder.UseSqlServer("Server=sql.ects;Database=Practica12;User ID=student_02;Password=student_02;TrustServerCertificate=True;");
+
 
         }
     }

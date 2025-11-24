@@ -5028,23 +5028,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\petr1\\.nuget\\packages\\": {},
+    "C:\\Users\\st310-02\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\ЕКТС\\гариев\\WPF_praktikaa7\\WPF_praktikaa7.csproj",
+      "projectUniqueName": "C:\\Users\\st310-02\\Documents\\yalimov\\practica2MainWPF\\practica2MainWPF\\WPF_praktikaa7.csproj",
       "projectName": "WPF_praktikaa7",
-      "projectPath": "D:\\ЕКТС\\гариев\\WPF_praktikaa7\\WPF_praktikaa7.csproj",
-      "packagesPath": "C:\\Users\\petr1\\.nuget\\packages\\",
-      "outputPath": "D:\\ЕКТС\\гариев\\WPF_praktikaa7\\obj\\",
+      "projectPath": "C:\\Users\\st310-02\\Documents\\yalimov\\practica2MainWPF\\practica2MainWPF\\WPF_praktikaa7.csproj",
+      "packagesPath": "C:\\Users\\st310-02\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\st310-02\\Documents\\yalimov\\practica2MainWPF\\practica2MainWPF\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\petr1\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\st310-02\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -5053,6 +5053,7 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -5070,8 +5071,7 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      },
-      "SdkAnalysisLevel": "9.0.200"
+      }
     },
     "frameworks": {
       "net8.0-windows7.0": {
@@ -5119,7 +5119,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.204/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

@@ -12,8 +12,8 @@ using WPF_praktikaa7.Data;
 namespace WPF_praktikaa7.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20251117175145_InitialDB")]
-    partial class InitialDB
+    [Migration("20251124053223_migrant")]
+    partial class migrant
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)

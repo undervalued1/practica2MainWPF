@@ -28,6 +28,7 @@ namespace WPF_praktikaa7.Pages
         public MainPage()
         {
             InitializeComponent();
+            DataContext = this;
         }
 
         private void GoForm(object sender, RoutedEventArgs e)

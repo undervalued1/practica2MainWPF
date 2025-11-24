@@ -31,6 +31,7 @@ namespace WPF_praktikaa7.Pages
         {
             InitializeComponent();
             _service = service;
+            DataContext = _user;
 
             if (editUser != null)
             {
