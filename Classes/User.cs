@@ -58,6 +58,13 @@ namespace WPF_praktikaa7.Classes
             set => SetProperty(ref _userProfile, value);
         }
 
+        private int _roleId;
+        public int RoleId
+        {
+            get => _roleId;
+            set => SetProperty(ref _roleId, value);
+        }
+
         private Role _role;
         public Role Role
         {

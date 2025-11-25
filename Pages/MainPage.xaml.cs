@@ -69,5 +69,10 @@ namespace WPF_praktikaa7.Pages
                 service.Remove(user);
             }
         }
+
+        private void Role(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new RoleList());
+        }
     }
 }

@@ -6,9 +6,14 @@
       xmlns:local="clr-namespace:WPF_praktikaa7.Pages"
       xmlns:rules="clr-namespace:WPF_praktikaa7.ValidationRules"
       xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+      xmlns:service="clr-namespace:WPF_praktikaa7.Service"
       mc:Ignorable="d" 
       Title="EditPage">
 
+    <Page.Resources>
+        <service:RoleService x:Key="rService"/>
+    </Page.Resources>
+    
     <Grid Background="{DynamicResource BackgroundForm}" HorizontalAlignment="Center">
         <Border Margin="40" CornerRadius="6" BorderBrush="{DynamicResource BorderColor}" 
                 Background="{DynamicResource CardBackground}" BorderThickness="4" Padding="20">
@@ -77,6 +82,11 @@
                     </TextBox>
                 </StackPanel>
 
+                <StackPanel>
+                    <ComboBox ItemsSource="{Binding Source={StaticResource rService}, Path=Roles}"
+                    DisplayMemberPath="Title" SelectedItem="{Binding Role}"/>
+                </StackPanel>
+                
                 <!-- Дата создания с валидацией -->
                 <StackPanel Margin="0,10">
                     

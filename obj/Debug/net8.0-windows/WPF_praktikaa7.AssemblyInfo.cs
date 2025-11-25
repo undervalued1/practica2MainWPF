@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WPF_praktikaa7")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dbe24336896ca2c21eb41cc228f451b48bfd5dcc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+862be95ab8ec4c8a312eb5b40c02131137e692a7")]
 [assembly: System.Reflection.AssemblyProductAttribute("WPF_praktikaa7")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WPF_praktikaa7")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -4,17 +4,17 @@
 winexe
 C#
 .cs
-C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\
 WPF_praktikaa7
 none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP
-C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\App.xaml
-1637828730
+D:\ЕКТС\гариев\practica2MainWPF\App.xaml
+18-647391573
 
-261507461971
-231-225684535
-MainWindow.xaml;Pages\EditPage.xaml;Pages\MainPage.xaml;Styles\Colors\ColorPalette.xaml;Styles\Themes\DarkTheme\DarkTheme.xaml;Styles\Themes\LightTheme\LightTheme.xaml;Styles\UI\AddButton.xaml;Styles\UI\BorderItem.xaml;Styles\UI\Button.xaml;Styles\UI\DeleteButton.xaml;Styles\UI\Grid.xaml;Styles\UI\Label.xaml;Styles\UI\MainMenu.xaml;Styles\UI\TextBox.xaml;Styles\UI\TextBoxPassword.xaml;Styles\UI\ValidationStyles.xaml;
+25823451879
+23137150653
+MainWindow.xaml;Pages\EditPage.xaml;Pages\MainPage.xaml;Pages\RoleForm.xaml;Pages\RoleList.xaml;Styles\Colors\ColorPalette.xaml;Styles\Themes\DarkTheme\DarkTheme.xaml;Styles\Themes\LightTheme\LightTheme.xaml;Styles\UI\AddButton.xaml;Styles\UI\BorderItem.xaml;Styles\UI\Button.xaml;Styles\UI\DeleteButton.xaml;Styles\UI\Grid.xaml;Styles\UI\Label.xaml;Styles\UI\MainMenu.xaml;Styles\UI\TextBox.xaml;Styles\UI\TextBoxPassword.xaml;Styles\UI\ValidationStyles.xaml;
 
 False
 

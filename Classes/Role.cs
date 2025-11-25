@@ -16,15 +16,15 @@ namespace WPF_praktikaa7.Classes
             set => SetProperty(ref _user, value);
         }
 
-        private int _id;
-        public int Id
+        private int _roleId;
+        public int RoleId
         {
-            get => _id;
-            set => SetProperty(ref _id, value);
+            get => _roleId;
+            set => SetProperty(ref _roleId, value);
         }
 
-        private int _title;
-        public int Title
+        private string _title;
+        public string Title
         {
             get => _title;
             set => SetProperty(ref _title, value);

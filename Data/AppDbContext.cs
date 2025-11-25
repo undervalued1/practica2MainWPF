@@ -17,7 +17,7 @@ namespace WPF_praktikaa7.Data
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer("Server=sql.ects;Database=Practica12;User ID=student_02;Password=student_02;TrustServerCertificate=True;");
+            optionsBuilder.UseSqlServer("Server=AZART;Database=Praktika12;Trusted_Connection=True;TrustServerCertificate=True;");
         }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -30,7 +30,7 @@ namespace WPF_praktikaa7.Data
             modelBuilder.Entity<Role>() // отношение один-ко-многим
                 .HasMany(g => g.Users)
                 .WithOne(t => t.Role)
-                .HasForeignKey(t => t.Id);
+                .HasForeignKey(t => t.RoleId);
         }
     }
 }

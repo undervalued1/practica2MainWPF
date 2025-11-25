@@ -4,6 +4,7 @@ using System.Collections.ObjectModel;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Microsoft.EntityFrameworkCore;
 using WPF_praktikaa7.Classes;
 using WPF_praktikaa7.Data;
 
@@ -41,6 +42,7 @@ namespace WPF_praktikaa7.Service
                 Password = user.Password,
                 CreatedAt = user.CreatedAt,
                 UserProfile = user.UserProfile,
+                Role = user.Role,
             };
             _db.Users.Add(_user);
             Commit();
@@ -51,11 +53,15 @@ namespace WPF_praktikaa7.Service
 
         public void GetAll()
         {
-            var users = _db.Users.ToList();
+            var users = _db.Users
+                .Include(u => u.Role)
+                .Include(u => u.UserProfile)
+                .ToList();
+
             Users.Clear();
-            foreach (var student in users)
+            foreach (var user in users)
             {
-                Users.Add(student);
+                Users.Add(user);
             }
         }
 

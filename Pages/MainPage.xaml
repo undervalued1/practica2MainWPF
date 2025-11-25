@@ -27,6 +27,7 @@
                     Grid.ColumnSpan="3">
             <Button Click="GoForm" Style="{StaticResource AddButton}"/>
             <Button Click="Edit" Content="Редактировать"/>
+            <Button Click="Role" Content="Роль"/>
             <Button Click="Remove" Style="{StaticResource DeleteButton}"/>
         </StackPanel>
 
@@ -50,6 +51,7 @@
                                         <TextBlock Text="{Binding Login}"/>
                                         <TextBlock Text="{Binding Name}"/>
                                         <TextBlock Text="{Binding Email}"/>
+                                        <TextBlock Text="{Binding Role.Title}"/>
                                         <TextBlock Text="{Binding CreatedAt, StringFormat={}{0:dd.MM.yyyy}}"/>
 
                                     </StackPanel>
@@ -82,7 +84,7 @@
                             <GridViewColumn.CellTemplate>
                                 <DataTemplate>
                                     <StackPanel>
-                                        <Image Source="{Binding UserProfile.Birthday}"/>
+                                        <Image Source="{Binding UserProfile.AvatarUrl}"/>
                                     </StackPanel>
                                 </DataTemplate>
                             </GridViewColumn.CellTemplate>
