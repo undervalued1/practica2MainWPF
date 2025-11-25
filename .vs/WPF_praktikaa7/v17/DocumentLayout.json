@@ -3,8 +3,20 @@
   "WorkspaceRootPath": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2mainwpf\\pages\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:pages\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2mainwpf\\pages\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:pages\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2mainwpf\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2mainwpf\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2mainwpf\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -43,18 +55,6 @@
       "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2mainwpf\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2mainwpf\\pages\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:pages\\editpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2mainwpf\\pages\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:pages\\editpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|d:\\\u0435\u043A\u0442\u0441\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2mainwpf\\validationrules\\isnulloremptyrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{868B2DA7-AB99-4BA9-8F5A-96E675477823}|WPF_praktikaa7.csproj|solutionrelative:validationrules\\isnulloremptyrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -74,11 +74,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "MainPage.xaml",
               "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\MainPage.xaml",
               "RelativeDocumentMoniker": "Pages\\MainPage.xaml",
@@ -91,7 +91,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\MainPage.xaml.cs",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAnwEoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:32:09.97Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Role.cs",
               "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Classes\\Role.cs",
               "RelativeDocumentMoniker": "Classes\\Role.cs",
@@ -104,7 +118,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "RoleForm.xaml",
               "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\RoleForm.xaml",
               "RelativeDocumentMoniker": "Pages\\RoleForm.xaml",
@@ -116,7 +130,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "RoleList.xaml",
               "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\RoleList.xaml",
               "RelativeDocumentMoniker": "Pages\\RoleList.xaml",
@@ -128,7 +142,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "RoleForm.xaml.cs",
               "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\RoleForm.xaml.cs",
               "RelativeDocumentMoniker": "Pages\\RoleForm.xaml.cs",
@@ -141,7 +155,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
@@ -152,7 +166,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "RoleList.xaml.cs",
               "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\RoleList.xaml.cs",
               "RelativeDocumentMoniker": "Pages\\RoleList.xaml.cs",
@@ -164,27 +178,41 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "UserService.cs",
               "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Service\\UserService.cs",
               "RelativeDocumentMoniker": "Service\\UserService.cs",
               "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Service\\UserService.cs",
               "RelativeToolTip": "Service\\UserService.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAIwD8AAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwCsAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-25T05:43:33.881Z"
+              "WhenOpened": "2025-11-25T05:43:33.881Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 0,
+              "Title": "EditPage.xaml",
+              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\EditPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\EditPage.xaml",
+              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\EditPage.xaml",
+              "RelativeToolTip": "Pages\\EditPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T05:34:16.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "EditPage.xaml.cs",
               "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\EditPage.xaml.cs",
               "RelativeDocumentMoniker": "Pages\\EditPage.xaml.cs",
               "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\EditPage.xaml.cs",
               "RelativeToolTip": "Pages\\EditPage.xaml.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAgwD8AAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-25T05:41:28.787Z"
+              "WhenOpened": "2025-11-25T05:41:28.787Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -212,30 +240,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "EditPage.xaml",
-              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\EditPage.xaml",
-              "RelativeDocumentMoniker": "Pages\\EditPage.xaml",
-              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\EditPage.xaml",
-              "RelativeToolTip": "Pages\\EditPage.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-25T05:34:16.386Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "MainPage.xaml.cs",
-              "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\MainPage.xaml.cs",
-              "RelativeDocumentMoniker": "Pages\\MainPage.xaml.cs",
-              "ToolTip": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Pages\\MainPage.xaml.cs",
-              "RelativeToolTip": "Pages\\MainPage.xaml.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAAD4v0oAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-25T05:32:09.97Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "RoleService.cs",
               "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Service\\RoleService.cs",
               "RelativeDocumentMoniker": "Service\\RoleService.cs",
@@ -259,7 +264,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "D:\\\u0415\u041A\u0422\u0421\\\u0433\u0430\u0440\u0438\u0435\u0432\\practica2MainWPF\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Data\\AppDbContext.cs",

@@ -41,7 +41,7 @@ namespace WPF_praktikaa7.Service
                 Email = user.Email,
                 Password = user.Password,
                 CreatedAt = user.CreatedAt,
-                UserProfile = user.UserProfile,
+                //UserProfile = user.UserProfile,
                 Role = user.Role,
             };
             _db.Users.Add(_user);

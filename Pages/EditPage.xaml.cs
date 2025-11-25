@@ -26,7 +26,7 @@ namespace WPF_praktikaa7.Pages
         public User _user = new();
         private User _originalUser; // Для хранения оригинала при редактировании
         bool isEdit = false;
-
+        
         public EditPage(UserService service, User? editUser = null)
         {
             InitializeComponent();
