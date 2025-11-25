@@ -31,14 +31,15 @@ namespace WPF_praktikaa7.Pages
         {
             InitializeComponent();
             _service = service;
-            DataContext = _user;
 
             if (editUser != null)
             {
                 _user = editUser;
-                _originalUser = _service.Users.FirstOrDefault(u => u.Id == editUser.Id); // Находим оригинал в коллекции
+                _originalUser = _service.Users.FirstOrDefault(u => u.Id == editUser.Id); // Находим оригинал в коллекции 
                 isEdit = true;
             }
+            if (_user.UserProfile == null) // если сущности профиль нет, создадим ее 
+                _user.UserProfile = new();
             DataContext = _user;
         }
 

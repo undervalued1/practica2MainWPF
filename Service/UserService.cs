@@ -39,7 +39,8 @@ namespace WPF_praktikaa7.Service
                 Name = user.Name,
                 Email = user.Email,
                 Password = user.Password,
-                CreatedAt = user.CreatedAt
+                CreatedAt = user.CreatedAt,
+                UserProfile = user.UserProfile,
             };
             _db.Users.Add(_user);
             Commit();

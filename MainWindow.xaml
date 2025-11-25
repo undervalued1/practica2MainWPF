@@ -6,7 +6,9 @@
         xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
         xmlns:local="clr-namespace:WPF_praktikaa7"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800"
+        Title="MainWindow"
+        SizeToContent="Height"
+        Width="800"
         Background="{DynamicResource BackgroundForm}">
     <Grid>
         <Grid.RowDefinitions>

@@ -7,10 +7,9 @@
       xmlns:rules="clr-namespace:WPF_praktikaa7.ValidationRules"
       xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
       mc:Ignorable="d" 
-      d:DesignHeight="450" d:DesignWidth="800"
       Title="EditPage">
 
-    <Grid Background="{DynamicResource BackgroundForm}">
+    <Grid Background="{DynamicResource BackgroundForm}" HorizontalAlignment="Center">
         <Border Margin="40" CornerRadius="6" BorderBrush="{DynamicResource BorderColor}" 
                 Background="{DynamicResource CardBackground}" BorderThickness="4" Padding="20">
             <StackPanel>

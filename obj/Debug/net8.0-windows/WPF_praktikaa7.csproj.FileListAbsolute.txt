@@ -467,7 +467,6 @@ C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\
 C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Pages\EditPage.g.cs
 C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
 C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\App.g.cs
-C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7_Content.g.cs
 C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
 C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.cache
 C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.lref

@@ -6,43 +6,90 @@
       xmlns:local="clr-namespace:WPF_praktikaa7.Pages"
       xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
       mc:Ignorable="d" 
-      d:DesignHeight="450" d:DesignWidth="800"
       DataContext="{Binding RelativeSource={RelativeSource Self}}"
       Title="MainPage">
 
-    <Grid Background="{DynamicResource BackgroundForm}">
+    <Grid Background="{DynamicResource BackgroundForm}"
+          HorizontalAlignment="Center">
         <Grid.RowDefinitions>
             <RowDefinition Height="80"/>
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
 
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
         <!-- Панель кнопок с разными стилями -->
-        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center"
+                    Grid.ColumnSpan="3">
             <Button Click="GoForm" Style="{StaticResource AddButton}"/>
             <Button Click="Edit" Content="Редактировать"/>
             <Button Click="Remove" Style="{StaticResource DeleteButton}"/>
         </StackPanel>
 
-        <!-- Список пользователей в Border -->
+
         <Border Grid.Row="1" Margin="20" BorderBrush="{DynamicResource BorderColor}" 
-                Background="{DynamicResource CardBackground}" BorderThickness="4" CornerRadius="6">
+                Background="{DynamicResource CardBackground}" BorderThickness="4" CornerRadius="6"
+                Grid.ColumnSpan="3">
             <ListView ItemsSource="{Binding service.Users}"
-                   MouseDoubleClick="Edit"
-                   SelectedItem="{Binding user}">
-                <ListView.ItemTemplate>
-                    <DataTemplate>
-                        <Border Margin="5" Padding="10" CornerRadius="4" 
-                                BorderBrush="{DynamicResource BorderColor}" BorderThickness="1">
-                            <StackPanel Orientation="Horizontal">
-                                <TextBlock Text="{Binding Id}" Width="50" FontWeight="Bold"/>
-                                <TextBlock Text="{Binding Login}" Width="120" Margin="10,0"/>
-                                <TextBlock Text="{Binding Name}" Width="120" Margin="10,0"/>
-                                <TextBlock Text="{Binding Email}" Width="200" Margin="10,0"/>
-                                <TextBlock Text="{Binding CreatedAt, StringFormat={}{0:dd.MM.yyyy}}" Width="100" Margin="10,0"/>
-                            </StackPanel>
-                        </Border>
-                    </DataTemplate>
-                </ListView.ItemTemplate>
+          MouseDoubleClick="Edit"
+          SelectedItem="{Binding user}">
+                <ListView.View>
+                    <GridView>
+
+
+                        <GridViewColumn Header="Данные">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Vertical">
+
+                                        <TextBlock Text="{Binding Id, StringFormat={}Идентификатор: {0}}"/>
+                                        <TextBlock Text="{Binding Login}"/>
+                                        <TextBlock Text="{Binding Name}"/>
+                                        <TextBlock Text="{Binding Email}"/>
+                                        <TextBlock Text="{Binding CreatedAt, StringFormat={}{0:dd.MM.yyyy}}"/>
+
+                                    </StackPanel>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
+
+
+                        <GridViewColumn Header="Данные о профиле">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Vertical">
+                                        <TextBlock Text="{Binding UserProfile.Id, 
+                                            StringFormat={}Идентификатор профиля: {0}}"/>
+                                        
+                                        <TextBlock Text="{Binding UserProfile.Phone, 
+                                            StringFormat={}Номер телефона: {0:### ### ## ##}}"/>
+                                        
+                                        <TextBlock Text="{Binding UserProfile.Birthday, 
+                                            StringFormat={}Дата рождения:{0:dd.MM.yyyy}}"/>
+                                        
+                                        <TextBlock Text="{Binding UserProfile.Bio, 
+                                            StringFormat={}Описание: {0}}"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
+
+                        <GridViewColumn Header="Аватарка">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <StackPanel>
+                                        <Image Source="{Binding UserProfile.Birthday}"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
+                        
+                    </GridView>
+                </ListView.View>
             </ListView>
         </Border>
     </Grid>

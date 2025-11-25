@@ -11,9 +11,9 @@ false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP
 C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\App.xaml
 1637828730
-22536801419
-201746257312
-2311823489650
+
+261507461971
+231-225684535
 MainWindow.xaml;Pages\EditPage.xaml;Pages\MainPage.xaml;Styles\Colors\ColorPalette.xaml;Styles\Themes\DarkTheme\DarkTheme.xaml;Styles\Themes\LightTheme\LightTheme.xaml;Styles\UI\AddButton.xaml;Styles\UI\BorderItem.xaml;Styles\UI\Button.xaml;Styles\UI\DeleteButton.xaml;Styles\UI\Grid.xaml;Styles\UI\Label.xaml;Styles\UI\MainMenu.xaml;Styles\UI\TextBox.xaml;Styles\UI\TextBoxPassword.xaml;Styles\UI\ValidationStyles.xaml;
 
 False

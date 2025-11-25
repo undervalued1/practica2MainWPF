@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -48,6 +49,20 @@ namespace WPF_praktikaa7.Classes
         {
             get => _createdAt;
             set => SetProperty(ref _createdAt, value);
+        }
+
+        private UserProfile _userProfile;
+        public UserProfile UserProfile
+        {
+            get => _userProfile;
+            set => SetProperty(ref _userProfile, value);
+        }
+
+        private Role _role;
+        public Role Role
+        {
+            get => _role;
+            set => SetProperty(ref _role, value);
         }
     }
 }
